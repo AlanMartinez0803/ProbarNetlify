@@ -1,0 +1,1206 @@
+﻿/*body {
+    padding-top: 50px;
+    padding-bottom: 20px;
+}*/
+
+/* Set padding to keep content from hitting the edges */
+/*.body-content {
+    padding-left: 15px;
+    padding-right: 15px;
+}*/
+
+/* Override the default bootstrap behavior where horizontal description lists 
+   will truncate terms that are too long to fit in the left column 
+*/
+/*.dl-horizontal dt {
+    white-space: normal;
+}*/
+
+/* Set width on the form input elements since they're 100% wide by default */
+/*input,
+select,
+textarea {
+    max-width: 280px;
+}*/
+
+
+/*Modal Acuerdos muestra el folio del Acuerdo Creado*/
+.request-number {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+    color: #d91100;
+}
+
+.badge {
+    padding: 5px 5px 5px;
+    font-size: 12.025px;
+    font-weight: bold;
+    white-space: nowrap;
+    -webkit-border-radius: 9px;
+    -moz-border-radius: 9px;
+    border-radius: 9px;
+}
+
+    .badge:hover {
+        color: #ffffff;
+        text-decoration: none;
+        cursor: pointer;
+    }
+
+.badge-error {
+    background-color: #D83D3D;
+}
+
+    .badge-error:hover {
+        background-color: #D83D3D;
+    }
+
+.badge-warning {
+    background-color: #E8BD39;
+}
+
+    .badge-warning:hover {
+        background-color: #E8BD39;
+    }
+
+.badge-success {
+    background-color: green;
+}
+
+    .badge-success:hover {
+        background-color: green;
+    }
+
+.badge-info {
+    background-color: #3a87ad;
+}
+
+    .badge-info:hover {
+        background-color: #2d6987;
+    }
+
+.badge-inverse {
+    background-color: #333333;
+}
+
+    .badge-inverse:hover {
+        background-color: #1a1a1a;
+    }
+
+.sidebar-menu > li > a > .fa, .sidebar-menu > li > a > .fas, .sidebar-menu .treeview-menu > li > a > .far, .sidebar-menu > li > a > .glyphicon, .sidebar-menu > li > a > .ion {
+    width: 20px !important;
+}
+
+.sidebar-menu .treeview-menu > li > a > .fa, .sidebar-menu .treeview-menu > li > a > .fas, .sidebar-menu .treeview-menu > li > a > .far, .sidebar-menu .treeview-menu > li > a > .glyphicon, .sidebar-menu .treeview-menu > li > a > .ion {
+    width: 20px !important;
+}
+
+.textarea {
+    -moz-appearance: textfield-multiline;
+    -webkit-appearance: textarea;
+    border: 1px solid gray;
+    font: medium -moz-fixed;
+    font: -webkit-small-control;
+    height: 28px;
+    overflow: auto;
+    padding: 2px;
+    resize: both;
+    width: 400px;
+}
+
+#LogoutButton {
+    background-color: #d9534f !important;
+}
+
+    #LogoutButton:hover {
+        background-color: #b55250 !important;
+    }
+
+.main-header {
+    z-index: 1000 !important;
+}
+
+/*Modals*/
+.modal-body {
+    min-height: calc(60vh - 258px);
+    max-height: calc(100vh - 212px);
+    /* min-height: calc(100vh - 212px);
+    max-height: calc(100vh - 212px); */
+
+    overflow-y: auto !important;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+.modal-header {
+    cursor: move;
+}
+.modal-header .close {
+    color: white;
+    opacity: 0.7;
+}
+
+.modal-header .close:hover {
+    opacity: 1;
+}
+
+.pagination {
+    margin: 0px;
+}
+
+@media (min-width: 768px) {
+    .modal-xl {
+        width: 90%;
+        max-width: 90%;
+        /* min-height: calc(60vh - 258px);
+        max-height: calc(100vh - 212px);*/
+    }
+}
+
+/*END Modals*/
+
+/*chosen*/
+.chosen-container-single .chosen-single {
+    height: 35px;
+}
+
+.chzn-drop {
+    overflow: auto;
+    max-height: 75px;
+}
+/*END chosen*/
+
+/*Datepicker CSS */
+.datepicker-dropdown {
+    padding: 4px !important;
+}
+
+.datepicker table tr td, .datepicker table tr th {
+    border-radius: 0px !important;
+}
+
+.text-align-right {
+    text-align: right;
+}
+
+#calendar thead {
+    background: #08bf6b !important;
+}
+
+#calendar .table-condensed {
+    width: 100% !important;
+}
+
+#calendar .datepicker-days {
+    width: 100%;
+}
+
+#calendar .datepicker-inline {
+    width: 100% !important;
+}
+/*end Datepicker CSS */
+
+.input-group-btn {
+    width: 35%;
+}
+
+.input-group {
+    /*margin: 0.5% 0;*/
+    /*width: 90%;*/
+    width: 100%;
+}
+
+.input-group-addon.btn {
+    border-radius: 0px 4px 4px 0px !important;
+}
+
+
+/* th > input[type="checkbox"] {
+  margin-top: 0px !important;
+} */
+
+input[type="checkbox"] {
+    transform: scale(1.9);
+    cursor: pointer;
+    margin: 10px 10px 0px 10px !important;
+}
+
+.btn[disabled="true"] {
+    cursor: not-allowed !important;
+    pointer-events: none;
+}
+
+    .btn[disabled="true"] i {
+        cursor: not-allowed !important;
+    }
+
+.spanFormLabel {
+    width: 45% !important;
+}
+
+.carouselControls {
+    text-align: center;
+}
+
+.carrucel {
+    display: inline-block;
+    background: rgba(0, 0, 0, 0);
+    background-image: url(images/001.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100px;
+    margin: 0 2px;
+    text-align: center;
+    color: rgba(213, 208, 208, 0.96);
+    width: 100px;
+}
+
+.spanCarrucel {
+    display: inline-block;
+    margin-top: 40%;
+    color: lime;
+}
+
+.cbSelect {
+    -ms-transform: scale(1.5); /* IE */
+    -moz-transform: scale(1.5); /* FF */
+    -webkit-transform: scale(1.5); /* Safari and Chrome */
+    -o-transform: scale(1.5); /* Opera */
+}
+
+
+.buscador {
+    width: 60% !important;
+}
+
+.error {
+    color: #dd4b39;
+}
+
+.lblError {
+    color: #dd4b39;
+}
+
+/*Tables*/
+.thSort {
+    cursor: cell !important;
+    user-select: none;
+}
+
+.trSort, .trProveedor {
+    cursor: pointer !important;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    /*
+     Introduced in IE 10.
+     See http://ie.microsoft.com/testdrive/HTML5/msUserSelect/
+   */
+    -ms-user-select: none;
+    user-select: none;
+}
+
+thead {
+    background-color: #3c8dbc;
+    color: #ffffff;
+}
+
+th.Karum {
+    background-color: rgb(253, 160, 104) !important;
+    color: #ffffff;
+}
+
+th.totales {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+th.WhiteTable {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+table.dataTable tbody tr.selected {
+    background-color: #00c0ef;
+}
+
+.table-bordered > thead > tr > th,
+.table-bordered > tbody > tr > th,
+.table-bordered > tfoot > tr > th,
+.table-bordered > thead > tr > td,
+.table-bordered > tbody > tr > td,
+.table-bordered > tfoot > tr > td {
+    border: 0px solid #ddd !important;
+    border-top: 1px solid #ddd !important;
+}
+
+/* EN Tables*/
+.TextBoxAsLabel {
+    border: none;
+    background-color: #f4f4f4;
+    background: transparent;
+}
+
+.check-align {
+    text-align: center;
+}
+
+.text-strong {
+    font-size: 1.3em;
+}
+
+.mini-textbox {
+    width: 10em;
+}
+
+.style-hr {
+    border: 0;
+    height: 1px;
+    background-image: -webkit-linear-gradient(left, #f0f0f0, #8c8b8b, #f0f0f0);
+    background-image: -moz-linear-gradient(left, #f0f0f0, #8c8b8b, #f0f0f0);
+    background-image: -ms-linear-gradient(left, #f0f0f0, #8c8b8b, #f0f0f0);
+    background-image: -o-linear-gradient(left, #f0f0f0, #8c8b8b, #f0f0f0);
+}
+
+/* Base for label styling */
+/* hover style just for information */
+label:hover:before {
+    border: 1px solid #4778d9 !important;
+}
+
+.disabledTab {
+    position: relative;
+    cursor: not-allowed; /* This is used */
+}
+
+    .disabledTab a {
+        pointer-events: none;
+    }
+
+.TxtTlowercase {
+    text-transform: lowercase;
+}
+
+.TxtTouppercase {
+    text-transform: uppercase;
+}
+
+.TxtTocapitalize {
+    text-transform: capitalize;
+}
+
+/*Modal eliminar en anticipo proveedor crear*/
+.label-weigth {
+    font-weight: 100;
+}
+
+/*Botones de id y estatus en anticipo proveedor*/
+
+.btn-margin-left {
+    margin-left: 4%;
+}
+
+/*botones aceptar y rechazar en editar anticipo proveedor*/
+
+#btnAceptar {
+    margin-left: 2%;
+}
+
+#btnRechazar {
+    margin-left: 2%;
+}
+
+.btnE {
+    margin-left: 2%;
+}
+
+/*botones enviar, regresar e imprimir en crear anticipo proveedor*/
+
+#btnRegresar {
+    margin-left: -8%;
+}
+
+#btnImprimir {
+    margin-left: 2%;
+}
+
+#btnC {
+    margin-left: 2%;
+}
+
+#btnRegresarEstatus {
+    margin-left: 2%;
+}
+
+tr.active > td {
+    background-color: #a7cfe6 !important;
+}
+
+
+/* enable absolute positioning */
+.inner-addon {
+    position: relative;
+}
+
+    /* style icon */
+    .inner-addon .glyphicon {
+        position: absolute;
+        padding: 10px;
+        pointer-events: none;
+    }
+
+/* align icon */
+.left-addon .glyphicon {
+    left: 0px;
+}
+
+.right-addon .glyphicon {
+    right: 0px;
+}
+
+/* add padding  */
+.left-addon input {
+    padding-left: 30px;
+}
+
+.right-addon input {
+    padding-right: 30px;
+}
+
+#logoMapco {
+    height: auto;
+    width: auto;
+    max-width: 200px;
+    max-height: 200px;
+}
+
+.jumbotron.kiosko {
+    border-radius: 6px;
+    background-color: #e7e7e7;
+}
+
+#logoEddieFikas {
+    height: auto;
+    width: auto;
+    max-width: 300px;
+    max-height: 300px;
+}
+
+/*Autocomplete bootstrap Styled*/
+/* IE 6 doesn't support max-height
+   * we use height instead, but this forces the menu to always be this tall
+   */
+* html .ui-autocomplete {
+    height: 300px !important;
+}
+
+.ui-autocomplete {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    display: none;
+    float: left;
+    min-width: 160px;
+    list-style: none;
+    font-size: 14px;
+    text-align: left;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    -webkit-box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175);
+    background-clip: padding-box;
+    max-height: 300px !important;
+    overflow-y: auto !important;
+    /* prevent horizontal scrollbar */
+    overflow-x: hidden !important;
+}
+
+
+    .ui-autocomplete > li > div {
+        display: block;
+        padding: 3px 20px;
+        clear: both;
+        font-weight: normal;
+        line-height: 1.42857143;
+        color: #333333;
+        white-space: nowrap;
+    }
+
+.ui-state-hover,
+.ui-state-active,
+.ui-state-focus {
+    text-decoration: none;
+    color: #262626;
+    background-color: #f5f5f5;
+    cursor: pointer;
+}
+
+.ui-helper-hidden-accessible {
+    border: 0;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+}
+
+#divArticuloSATFleteExterno > .ui-autocomplete {
+    position: fixed !important;
+}
+/*END Autocomplete bootstrap Styled*/
+
+/*PivotTable*/
+#PivotContainer {
+    overflow: auto !important;
+}
+
+.pvtTable th {
+    background-color: #3c8dbc !important;
+    color: #ffffff !important;
+}
+
+.pvtTable.pvtRowLabel {
+    background-color: #3c8dbc !important;
+    color: #ffffff !important;
+}
+
+.pvtUiCell {
+    padding: 20px !important;
+}
+
+.pvtAggregator, .pvtSearch {
+    height: 34px !important;
+    padding: 6px 12px !important;
+    font-size: 14px !important;
+    line-height: 1.42857143 !important;
+    color: #555 !important;
+    background-color: #fff !important;
+    background-image: none !important;
+    border: 1px solid #ccc !important;
+    border-radius: 4px !important;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075) !important;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075) !important;
+    -webkit-transition: border-color ease-in-out .15s, -webkit-box-shadow ease-in-out .15s !important;
+    -o-transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s !important;
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s !important;
+}
+
+.pvtRenderer {
+    height: 34px !important;
+    padding: 6px 12px !important;
+    font-size: 14px !important;
+    line-height: 1.42857143 !important;
+    color: #555 !important;
+    background-color: #fff !important;
+    background-image: none !important;
+    border: 1px solid #ccc !important;
+    border-radius: 4px !important;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075) !important;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075) !important;
+    -webkit-transition: border-color ease-in-out .15s, -webkit-box-shadow ease-in-out .15s !important;
+    -o-transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s !important;
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s !important;
+}
+
+.pvtAttrDropdown, .pvtAttr {
+    height: 34px !important;
+    padding: 6px 12px !important;
+    font-size: 14px !important;
+    line-height: 1.42857143 !important;
+    color: #555 !important;
+    background-color: #fff !important;
+    background-image: none !important;
+    border: 1px solid #ccc !important;
+    border-radius: 4px !important;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075) !important;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075) !important;
+    -webkit-transition: border-color ease-in-out .15s, -webkit-box-shadow ease-in-out .15s !important;
+    -o-transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s !important;
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s !important;
+}
+
+.pvtFilterBox {
+    border-top-left-radius: 3px !important;
+    border-top-right-radius: 3px !important;
+    border-bottom-right-radius: 3px !important;
+    border-bottom-left-radius: 3px !important;
+    padding: 10px !important;
+    border: 1px solid #ccc !important;
+}
+
+    .pvtFilterBox button {
+        display: inline-block !important;
+        padding: 6px 12px !important;
+        /* margin-bottom: 0 !important; */
+        font-size: 14px !important;
+        font-weight: normal !important;
+        line-height: 1.42857143 !important;
+        text-align: center !important;
+        white-space: nowrap !important;
+        vertical-align: middle !important;
+        -ms-touch-action: manipulation !important;
+        touch-action: manipulation !important;
+        cursor: pointer !important;
+        -webkit-user-select: none !important;
+        -moz-user-select: none !important;
+        -ms-user-select: none !important;
+        user-select: none !important;
+        background-image: none !important;
+        border: 1px solid transparent !important;
+        border-radius: 4px !important;
+        color: #333 !important;
+        background-color: #fff !important;
+        border-color: #ccc !important;
+        margin: 4px !important;
+    }
+
+        .pvtFilterBox button:hover {
+            color: #333 !important;
+            background-color: #e6e6e6 !important;
+            border-color: #adadad !important;
+            text-decoration: none !important;
+        }
+
+
+table.pvtAxisContainer, .pvtVals, .pvtAxisContainer, .pvtAxisContainer {
+    border-radius: 4px !important;
+    border-collapse: separate !important;
+    border-spacing: 2px !important;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075) !important;
+    border: 1px solid #ccc !important;
+}
+
+table.pvtUi {
+    border-spacing: 4px !important;
+    border-collapse: inherit !important;
+}
+/*PivotTable*/
+
+
+/*MoneyField*/
+.moneyField {
+    text-align: right !important;
+}
+
+/*bootstrap progress points*/
+.one, .two, .three {
+    position: absolute;
+    margin-top: -10px;
+    z-index: 1;
+    height: 40px;
+    width: 40px;
+    border-radius: 25px;
+}
+
+.one {
+    left: 25%;
+}
+
+.two {
+    left: 50%;
+}
+
+.three {
+    left: 75%;
+}
+
+.primary-color {
+    background-color: #4989bd;
+}
+
+.success-color {
+    background-color: #5cb85c;
+}
+
+.danger-color {
+    background-color: #d9534f;
+}
+
+.warning-color {
+    background-color: #f0ad4e;
+}
+
+.info-color {
+    background-color: #5bc0de;
+}
+
+.no-color {
+    background-color: inherit;
+}
+/* END bootstrap progress points*/
+
+.VersionLabel {
+    float: right !important;
+}
+
+.QuitarPadding {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.PonerBordes {
+    border-color: black;
+    border-width: 1px;
+    border-style: groove;
+}
+
+.BordeIzquierdo {
+    border-left-color: black;
+    border-left-width: 1px;
+    border-left-style: solid;
+}
+
+.btnCancelar:hover {
+    background-color: #DBD2D2;
+}
+
+.letraNormal {
+    background-color: white;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    color: #333;
+    font-weight: bold;
+    border: 0;
+}
+
+.colorverde {
+    display: inline-block;
+    min-width: 10px;
+    padding: 3px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    background-color: green;
+    border-radius: 10px;
+}
+
+.coloramarillo {
+    display: inline-block;
+    min-width: 10px;
+    padding: 3px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    background-color: #E8BD39;
+    border-radius: 10px;
+}
+
+.colorRojo {
+    display: inline-block;
+    min-width: 10px;
+    padding: 3px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    background-color: #D83D3D;
+    border-radius: 10px;
+}
+
+.colorblue {
+    display: inline-block;
+    min-width: 10px;
+    padding: 3px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    background-color: #337ab7;
+    border-radius: 10px;
+}
+
+#ImgSubirCV {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cvArchivo {
+    width: 100%;
+}
+
+.SpanEstatus {
+    box-sizing: content-box;
+    width: 100%;
+    padding: 5px;
+    padding-bottom: 1px;
+}
+
+#ModalActualizarDatos {
+    background-color: rgba(0,0,0,0) !important;
+}
+
+.EstadoActualizar {
+    padding-top: 5px;
+    padding-bottom: 10px;
+}
+
+    .EstadoActualizar:hover,
+    .btnArchivar:hover {
+        background-color: #DBD2D2;
+    }
+
+.PequeñoPadding {
+    padding-left: 2px;
+}
+
+/* switch slider  */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+
+    .switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+    .slider:before {
+        position: absolute;
+        content: "";
+        height: 26px;
+        width: 26px;
+        left: 4px;
+        bottom: 4px;
+        background-color: white;
+        -webkit-transition: .4s;
+        transition: .4s;
+    }
+
+input:checked + .slider {
+    background-color: #2196F3;
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+    border-radius: 34px;
+}
+
+    .slider.round:before {
+        border-radius: 50%;
+    }
+
+/* Style BioMetrico*/
+canvas {
+    border: 1px solid #ccc;
+    border-radius: 0.25rem;
+}
+
+.fingerprint-area {
+    width: 150px;
+    height: 200px;
+    border: 4px solid #ccc;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    color: #ccc;
+}
+
+    .fingerprint-area img {
+        width: 140px;
+        height: 160px;
+    }
+
+.scanning {
+    border-color: #337ab7;
+    color: #337ab7;
+    animation: pulse 1s infinite;
+}
+
+.authorized {
+    border-color: #5cb85c;
+    color: #5cb85c;
+}
+
+.unauthorized {
+    border-color: #d9534f;
+    color: #d9534f;
+}
+
+
+.fc-col-header-cell {
+    background-color: white !important;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+/*----------------*/
+
+/* Update Costos*/
+.resultados-section {
+    display: none;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.titulo-seccion {
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.resultado-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+    .resultado-item:hover {
+        background-color: var(--accent-color);
+        transform: translateY(-2px);
+    }
+
+.codigo {
+    font-weight: 700;
+    color: var(--primary-color);
+    min-width: 100px;
+}
+
+.descripcion {
+    flex-grow: 1;
+    margin-left: 15px;
+}
+/* Modal Custodias */
+.form-section {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 4px;
+    border: 1px solid #e3e3e3;
+}
+
+.section-title {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 16px;
+    border-bottom: 2px solid #337ab7;
+    padding-bottom: 5px;
+}
+
+.movement-type-section {
+    border-left: 4px solid #337ab7;
+    margin-bottom: 25px;
+}
+
+.common-section {
+    border-left: 4px solid #5bc0de;
+}
+
+.custodias-header {
+    background-color: #337ab7;  
+    color: white;
+    border-radius: 6px 6px 0 0;
+}
+
+/* Added styles for hiding/showing sections */
+        .hidden {
+            display: none;
+        }
+    
+        .dynamic-section {
+            transition: all 0.3s ease;
+        }
+
+
+    /* --------------- */
+
+/*.alert {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 5px;
+    animation: fadeInOut 2.5s forwards;
+    display: none;
+}*/
+
+/*Botones de editar anticipo proveedor*/
+@media (max-width: 768px) and (min-width:320px) {
+    #AsignarEstatus {
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width:1199px) and (min-width:768px) {
+
+    .btn-top-proveedor {
+        margin-top: 1em;
+    }
+}
+
+@media (max-width:2000px) and (min-width:1600px) {
+    /*Anticipo proveedor boton buscar proveedor*/
+    .btn-left {
+        margin-left: -2%;
+    }
+}
+
+@media(max-width:1600px) and (min-width:1400px) {
+    .btn-left {
+        margin-left: -4%;
+    }
+}
+
+@media(max-width:1400px) and (min-width:1200px) {
+    .btn-left {
+        margin-left: -5%;
+    }
+}
+
+/*Botones en resoluciones de celular*/
+@media all and (max-width:767px) {
+    .btn-form {
+        width: 100%;
+    }
+
+    .btn-top {
+        margin-top: 4%;
+    }
+
+    .btn-modal-aceptar {
+        width: 49%;
+    }
+
+    .btn-modal-cancelar {
+        width: 48%;
+    }
+
+    .div-btn {
+        width: 100% !important;
+    }
+
+    .btn-footer-aceptar {
+        width: 50%;
+    }
+
+    .btn-footer-cancelar {
+        width: 48%;
+    }
+
+    /*Vista: anticipo proveedor*/
+
+    #btn-atras {
+        width: 32%;
+    }
+
+    .btn-med {
+        width: 33%;
+    }
+
+    /*Buscador*/
+    .buscador {
+        width: 100% !important;
+    }
+
+    #btnAceptar {
+        margin-left: 0;
+    }
+
+    #btnRegresar {
+        margin-left: 0;
+        margin-right: 2%
+    }
+
+    #btnImprimir {
+        margin-left: 0;
+    }
+
+    #btnC {
+        margin-left: 0;
+    }
+
+    /*Botones en crear anticipo proveedor*/
+    .btn-top {
+        margin-top: 1em;
+    }
+}
+
+
+
+
+
+@media (max-width:1199px) and (min-width:320px) {
+
+    .btn-margin-left {
+        margin-left: 1%;
+    }
+}

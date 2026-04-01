@@ -1,0 +1,277 @@
+﻿
+
+#gEvaluaciones {
+    width: 760px;
+    height: 35px;
+}
+
+
+
+/*Diseño del panel*/
+#lateral {
+    border-top-color: #0e0e0e;
+    border-right-color: #0e0e0e;
+    border-bottom-color: #0e0e0e;
+    border-left-color: #0e0e0e;
+    height: 160px;
+}
+
+#lateral3 {
+    border-top-color: #0e0e0e;
+    border-right-color: #0e0e0e;
+    border-bottom-color: #0e0e0e;
+    border-left-color: #0e0e0e;
+    height: 160px;
+}
+/*Estilo etiquela VER*/
+#Po {
+    color: #00b8e6;
+}
+
+
+#Boton {
+    position: center;
+}
+
+
+
+
+/*estilo del select*/
+
+/*Switch*/
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 35px;
+    height: 17px;
+}
+
+    .switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0px;
+    left: -31px;
+    right: 20px;
+    bottom: 1px;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+    .slider:before {
+        position: absolute;
+        content: "";
+        height: 11px;
+        width: 11px;
+        left: 5px;
+        bottom: 3px;
+        background-color: white;
+        -webkit-transition: 0.4s;
+        transition: 0.4s;
+    }
+
+input:checked + .slider {
+    background-color: #2196Fff3;
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+    border-radius: 10px;
+}
+
+    .slider.round:before {
+        border-radius: 100%;
+    }
+
+.pull-right {
+    float: right !important;
+    left: 18px;
+}
+
+.thead1 {
+    background-color: #3c8dbc00;
+    color: #0e0e0e;
+}
+
+.input_Barra {
+    left: auto;
+    bottom: auto;
+}
+
+.BoxEstilo {
+    width: 1186px;
+    height: 220px;
+}
+
+.BtnNew {
+    background-color: #009900;
+    color: white;
+}
+
+.BtnBuscar {
+    background-color: #00a3cc;
+    color: white;
+}
+
+.TbLetra {
+    font-size: 12px;
+}
+
+
+.CursorDiseño {
+    cursor: pointer;
+}
+
+
+.button:hover {
+    background-color: red;
+    color: black
+}
+
+.Modalresp {
+    max-height: 85%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+thead {
+    background-color: #ccccff;
+    color: black
+}
+
+
+/*.modal-dialog,
+
+.modal-body {*/
+    /* 100% = dialog height, 120px = header + footer */
+    /*max-height: calc(100% - 120px);
+    overflow-y: scroll;
+}*/
+
+.grab {
+    cursor: grab;
+}
+
+
+
+/* ====== CONSTRUCTOR DE ENCUESTA ====== */
+#SurveyBuilder {
+    margin-top: 25px;
+}
+
+.panel-lateral, .panel-central, .panel-config {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    min-height: 550px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Panel izquierdo */
+.titulo-lateral {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.tipo-pregunta {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: move;
+    background: #f9f9f9;
+    transition: all 0.2s ease;
+}
+
+.tipo-pregunta:hover {
+    background: #e8f3fc;
+    border-color: #3c8dbc;
+}
+
+.tipo-pregunta .descripcion {
+    font-size: 12px;
+    color: #777;
+    margin: 5px 0 0;
+}
+
+/* Panel central */
+.titulo-lienzo {
+    font-weight: 700;
+    color: #333;
+}
+
+.texto-ayuda {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.area-preguntas {
+    border: 2px dashed #ccc;
+    border-radius: 6px;
+    padding: 20px;
+    min-height: 350px;
+    background-color: #fafafa;
+}
+
+.pregunta {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.pregunta label {
+    font-weight: bold;
+}
+
+.pregunta .opciones {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.pregunta .opciones li {
+    margin-bottom: 8px;
+}
+
+/* Panel derecho */
+.panel-config label {
+    font-weight: 600;
+}
+
+.panel-config .checkbox {
+    margin-top: 10px;
+}
+
+/* General */
+.btn-success {
+    background-color: #3c8dbc;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #337ab7;
+}
+
+
+
+

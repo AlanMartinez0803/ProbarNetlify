@@ -1,0 +1,124 @@
+﻿.divMsg {
+    /*position: absolute;*/
+    z-index: 2000;
+    left: 69%;
+    width: 31%;
+    height: auto;
+    top: auto;
+    color: #808080 !important;
+    /*font-size: 26px;*/
+    position: fixed !important;
+    position: absolute;
+    bottom: 0;
+    /*overflow: auto;*/
+    /*position: absolute;
+    z-index: 2000;
+    left: 35%;
+    width: 30%;
+    height: 20%;
+    top: 0.5%;
+    color: .808080 !important;
+    font-size: 25px;*/
+}
+
+.msgContent {
+    text-align: left;
+}
+
+.icoMsg.fa-remove {
+    /*font-size: 5em !important;*/
+    color: red;
+    font-size: 5em !important;
+    /*margin-left: 0.5em;*/
+}
+
+.icoMsg.fa-check {
+    font-size: 5em !important;
+    color: green;
+}
+
+
+
+/*Responsivo para texto en mensaje*/
+@media all and (max-width: 2000px) {
+    p.msgContent {
+        font-size: 1.5em; /* 1.5x default size */
+    }
+
+    .icoMsg.fa-remove {
+        /*font-size: 5em !important;*/
+        color: red;
+        font-size: 6em !important;
+        /*margin-left: 0.5em;*/
+    }
+
+    .icoMsg.fa-check {
+        font-size: 6em !important;
+        color: green;
+    }
+}
+
+@media (max-width: 1400px) and (min-width: 1200px) {
+    p.msgContent {
+        font-size: 1.1em; /* 1.5x default size */
+    }
+
+    label {
+        font-size: 0.9em;
+    }
+
+    .marginTop {
+        margin-top: 0.6em;
+    }
+
+    .paddingTop {
+        padding-top: 0em !important;
+    }
+
+    .minSize {
+        font-size: 0.8em;
+    }
+}
+
+@media (max-width: 1700px) and (min-width: 1400px) {
+    .marginTop {
+        margin-top: 0.9em;
+    }
+
+    .paddingTop {
+        padding-top: 0em !important;
+    }
+
+    .minSize {
+        font-size: 0.9em;
+    }
+}
+
+@media all and (max-width: 1000px) { /* screen size until 1000px */
+    p.msgContent {
+        font-size: 1em; /* 1.2x default size */
+    }
+}
+
+@media all and (max-width: 500px) { /* screen size until 500px */
+    p.msgContent {
+        font-size: 0.8em; /* 0.8x default size */
+    }
+
+    .icoMsg.fa-remove {
+        /*font-size: 5em !important;*/
+        color: red;
+        font-size: 4em !important;
+    }
+
+    .icoMsg.fa-check {
+        font-size: 4em !important;
+        color: green;
+    }
+
+    .divMsg {
+        left: 55%;
+        width: 45%;
+        height: 16%;
+    }
+}

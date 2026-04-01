@@ -1,0 +1,569 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_LayoutV2.cshtml";
+}
+
+<script src="~/Scripts/App/ReposicionDeGastos/index.js"></script>
+<link rel="stylesheet" href="@Url.Content("~/Content/CustomDesign.css")" />
+
+
+
+<!-- BOTÓN PARA ABRIR -->
+<button class="btn btn-primary" data-toggle="modal" data-target="#modalBusquedaLote">
+   🐧 BuscarLote
+</button>
+<button class="btn btn-primary" data-toggle="modal" data-target="#modalBuscaProveedor">
+    👍 Busqueda Proveedor
+</button>
+<button class="btn btn-primary" data-toggle="modal" data-target="#modalValidador">💀 Validador XML</button>
+<button class="btn btn-primary" data-toggle="modal" data-target="#modalSucursales">
+    🤑 Prorratear
+</button>
+<!-- Modal Buscar Lote -->
+<div class="modal fade" id="modalBusquedaLote">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+
+           
+            <div class="modal-header bg-primary">
+                <h5 class="modal-title">BUSCAR LOTE</h5>
+                <button type="button" class="close text-white" data-dismiss="modal">
+                    <span>&times;</span>
+                </button>
+            </div>
+
+            
+            <div class="modal-body">
+                <div class="row">
+
+                   
+                    <div class="col-md-3 border-right">
+
+                        <div class="card card-outline card-primary">
+                            <div class="card-header p-2">
+                                <strong>Opciones</strong>
+                            </div>
+
+                            <div class="card-body p-2">
+
+                                <div class="form-group mb-2">
+                                    <label class="mb-1">Folio</label>
+                                    <input type="text" class="form-control form-control-sm">
+                                </div>
+
+                                <div class="form-group mb-2">
+                                    <label class="mb-1">Póliza</label>
+                                    <input type="text" class="form-control form-control-sm">
+                                </div>
+
+                                <div class="form-group mb-2">
+                                    <label class="mb-1">Sucursal</label>
+                                    <select class="form-control form-control-sm">
+                                        <option>Seleccione</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group mb-2">
+                                    <label class="mb-1">Tipo</label>
+                                    <select class="form-control form-control-sm">
+                                        <option>Seleccione</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group mb-2">
+                                    <label class="mb-1">Estatus</label>
+                                    <select class="form-control form-control-sm">
+                                        <option>Seleccione</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group mb-2">
+                                    <div class="custom-control custom-checkbox">
+                                        <input class="custom-control-input" type="checkbox" id="chkFecha">
+                                        <label for="chkFecha" class="custom-control-label">Filtrar por fecha</label>
+                                    </div>
+
+                                    <input type="date" class="form-control form-control-sm mt-1">
+                                    <input type="date" class="form-control form-control-sm mt-1">
+                                </div>
+
+                                <button class="btn btn-primary btn-sm btn-block">
+                                    <i class="fas fa-search"></i> Buscar
+                                </button>
+
+                                <button class="btn btn-secondary btn-sm btn-block">
+                                    Nueva búsqueda
+                                </button>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    
+                    <div class="col-md-9">
+                        <div class="card">
+                            <div class="card-header p-2">
+                                <strong>Resultados de la Busqueda</strong>
+
+                            </div>
+                            <div class="card-body p-2">
+                                <div style="max-height:400px; overflow-y:auto" class="table-responsive">
+                                    <table id="TablaGastos" class="table table-sm table-hover table-bordered">
+                                        <thead class="bg-light ">
+                                            <tr>
+                                                <th>Sucursal</th>
+                                                <th>Lote</th>
+                                                <th>Tipo Lote</th>
+                                                <th>Estatus Lote</th>
+                                                <th>Fecha Lote</th>
+                                                <th>Póliza</th>
+                                                <th>Estatus Póliza</th>
+                                                <th>Proveedor</th>
+                                                <th>Total Lote</th>
+                                                <th>Id Consolidado</th>
+                                                <th>Responsable Sucursal</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="tablaResultados">
+                                            <tr class="fila-seleccionada">
+
+                                            </tr>
+                                        </tbody>
+                                    </table>
+
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+
+
+
+                    @Scripts.Render("~/bundles/RenderMenu")
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Modal Buscar Lote-->
+<!--Modal Buscar Proveedor-->
+<div class="modal fade" id="modalBuscaProveedor">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+
+
+            <div class="modal-header header-blue">
+                <h5 class="modal-title text-white">BUSCA PROVEEDOR</h5>
+                <button type="button" class="close text-white" data-dismiss="modal">
+                    <span>&times;</span>
+                </button>
+            </div>
+
+
+            <div class="modal-body p-0">
+                <div class="row no-gutters">
+
+
+                    <div class="col-md-3 sidebar-filtros p-3">
+
+                        <h6 class="font-weight-bold ">Opciones de Busqueda</h6>
+
+                        <div class="form-group">
+                            <label>Frase:</label>
+                            <input type="text" class="form-control form-control-sm">
+                        </div>
+
+                        <hr>
+
+                        <h6 class="font-weight-bold">Campos a buscar</h6>
+
+                        <div class="form-group mb-2">
+                            <div class="custom-control custom-checkbox">
+                                <input type="checkbox" class="custom-control-input" id="chkNombre" checked>
+                                <label class="custom-control-label" for="chkNombre">Nombre</label>
+                            </div>
+
+                            <div class="custom-control custom-checkbox">
+                                <input type="checkbox" class="custom-control-input" id="chkCodigo">
+                                <label class="custom-control-label" for="chkCodigo">Código</label>
+                            </div>
+
+                            <div class="custom-control custom-checkbox">
+                                <input type="checkbox" class="custom-control-input" id="chkRazon" checked>
+                                <label class="custom-control-label" for="chkRazon">Razón Social</label>
+                            </div>
+
+                            <div class="custom-control custom-radio mt-2">
+                                <input type="radio" name="tipoRFC" class="custom-control-input" id="rfc">
+                                <label class="custom-control-label" for="rfc">RFC</label>
+                            </div>
+
+                            <div class="custom-control custom-radio">
+                                <input type="radio" name="tipoRFC" class="custom-control-input" id="curp">
+                                <label class="custom-control-label" for="curp">CURP</label>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-sm btn-block">
+                            <i class="fas fa-search"></i> Buscar
+                        </button>
+
+                        <button class="btn btn-light btn-sm btn-block">
+                            Nueva Búsqueda
+                        </button>
+
+                    </div>
+
+                    <!-- TABLA -->
+                    <div class="col-md-9 p-3">
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <div></div>
+                            <button class="btn btn-primary btn-sm">
+                                <i class="fas fa-plus-circle"></i> Agregar Proveedor
+                            </button>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="table table-sm table-hover table-bordered">
+                                <thead class="thead-light">
+                                    <tr>
+                                        <th>CODIGO</th>
+                                        <th>RFC</th>
+                                        <th>RSocial/Nombre</th>
+                                        <th>Poblacion</th>
+                                        <th>Giro</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="tablaProveedores">
+                                    <tr class="fila-seleccionada">
+                                        <td>3058</td>
+                                        <td>AFA0308063F0</td>
+                                        <td>ABASTECEDORA DE FIERRO Y ACERO SA DE CV</td>
+                                        <td>HERMOSILLO, SON.</td>
+                                        <td></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>3058</td>
+                                        <td>AFA0308063F0</td>
+                                        <td>ABASTECEDORA DE FIERRO Y ACERO SA DE CV</td>
+                                        <td>HERMOSILLO, SON.</td>
+                                        <td></td>
+                                    </tr>
+                                    <tr>
+                                        <td>3058</td>
+                                        <td>AFA0308063F0</td>
+                                        <td>ABASTECEDORA DE FIERRO Y ACERO SA DE CV</td>
+                                        <td>HERMOSILLO, SON.</td>
+                                        <td></td>
+                                    </tr>
+                                    <tr>
+                                        <td>3058</td>
+                                        <td>AFA0308063F0</td>
+                                        <td>ABASTECEDORA DE FIERRO Y ACERO SA DE CV</td>
+                                        <td>HERMOSILLO, SON.</td>
+                                        <td></td>
+                                    </tr>
+                                    <!--Usar mis Sp's 😈'-->
+                                </tbody>
+
+                            </table>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!--Modal Buscar Provedor-->
+<!--Modal Validador 💀-->
+<div class="modal fade" id="modalValidador">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+
+            <!-- HEADER -->
+            <div class="modal-header header-blue">
+                <h5 class="modal-title text-white">Validador</h5>
+                <button type="button" class="close text-white" data-dismiss="modal">
+                    <span>&times;</span>
+                </button>
+            </div>
+
+            <!-- BODY -->
+            <div class="modal-body">
+
+                <div class="row">
+
+                    <!-- IZQUIERDA -->
+                    <div class="col-md-6">
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">LOTE:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray" value="NAV-8692" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">PROVEEDOR:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray" value="MARCELO FERNANDEZ SALIDO" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">SERIE:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray" value="RINGGMFS" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">FOLIO:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray" value="2373" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">FECHA FACTURA:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray" value="28/02/2026 11:20 AM" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">UUID:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray" value="59DC760F-C58B-4C94-A64F" readonly></div>
+                        </div>
+
+                        <!-- CON OK -->
+                        <div class="form-group row mb-1 align-items-center">
+                            <label class="col-sm-5 col-form-label">FORMA DE PAGO:</label>
+
+                            <div class="col-sm-7 d-flex align-items-center">
+                                <input class="form-control form-control-sm input-gray mr-2"
+                                       value="03-Transferencia electronica de fondos" readonly>
+
+                                <span class="text-success font-weight-bold">OK</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group row mb-1 align-items-center">
+                            <label class="col-sm-5 col-form-label">METODO PAGO:</label>
+                            <div class="col-sm-5"><input class="form-control form-control-sm input-gray" value="PUE-Pago en una sola exhibicion" readonly></div>
+                            <div class="col-sm-2 text-success font-weight-bold">OK</div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">USO CFDI:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray" value="G03-Gastos en general" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">REGIMEN FISCAL:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray" value="606 - Arrendamiento" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1 align-items-center">
+                            <label class="col-sm-5 col-form-label">CNTA. PREDIAL:</label>
+                            <div class="col-sm-5"><input class="form-control form-control-sm input-gray" value="52000125001" readonly></div>
+                            <div class="col-sm-2 text-success font-weight-bold">OK</div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">MONEDA:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray text-right" value="MXN" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-5 col-form-label">TIPO CAMBIO:</label>
+                            <div class="col-sm-7"><input class="form-control form-control-sm input-gray text-right" value="0.00" readonly></div>
+                        </div>
+
+                    </div>
+
+                    <!-- DERECHA -->
+                    <div class="col-md-6">
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-6 col-form-label">TIPO COMPROBANTE:</label>
+                            <div class="col-sm-6"><input class="form-control form-control-sm input-gray text-center" value="I - Ingresos" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-6 col-form-label">SUB TOTAL:</label>
+                            <div class="col-sm-6"><input class="form-control form-control-sm input-gray text-right" value="109.297.00" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-6 col-form-label">IMP. TRASLADADOS:</label>
+                            <div class="col-sm-6"><input class="form-control form-control-sm input-gray text-right" value="17,487.52" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-6 col-form-label">IMP. RETENIDOS:</label>
+                            <div class="col-sm-6"><input class="form-control form-control-sm input-gray text-right" value="22588.08" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-6 col-form-label">IMPORTE:</label>
+                            <div class="col-sm-6"><input class="form-control form-control-sm input-gray text-right" value="104,196.44" readonly></div>
+                        </div>
+
+                        <div class="form-group row mb-1">
+                            <label class="col-sm-6 col-form-label">RFC RECEPTOR:</label>
+                            <div class="col-sm-6"><input class="form-control form-control-sm input-gray " value="MMA931202QJ4 - MAPCO MATERIALES" readonly></div>
+                        </div>
+
+                        <div class="text-center my-3">
+                            <h3 class="font-weight-normal">FACTURA VALIDADA</h3>
+                        </div>
+
+                        <div class="d-flex justify-content-between mt-3 flex-wrap">
+                            <button class="btn btn-primary btn-lg btn-custom ">REP</button>
+                            <button class="btn btn-primary btn-lg btn-custom ">PDF</button>
+                            <button class="btn btn-primary btn-lg btn-custom ">XML</button>
+                            <button class="btn btn-primary btn-lg btn-custom ">Salir</button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <hr>
+
+                <h6>Listado de artículos</h6>
+
+                <div class="border p-2 mb-2">Validación</div>
+
+                <div class="table-responsive">
+                    <table class="table table-sm table-bordered">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>Cód. SAT</th>
+                                <th>Descripción</th>
+                                <th>Cantidad</th>
+                                <th>Unidad</th>
+                                <th>Valor Unitario</th>
+                                <th>Importe</th>
+                                <th>Impuesto</th>
+                                <th>Tipo Factor</th>
+                                <th>Tasa Cuota</th>
+                                <th>ImpuestosRetenidosArt</th>
+                                <th>Moneda</th>
+                                <th>TipoCambio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>84121500 - Instituciones bancarias - Instituciones bancarias</td>
+                                <td>INTERES COBRADOS POR ANTICIPADO</td>
+                                <td>1.00</td>
+                                <td>
+                                    E48 - Unidad de servicio - Unidad de conteo que define
+                                    el numero de unidades de servicio
+                                    (unidad de servicio: definido periodo/ propiedad/ centro/ utilidad de alimentación).
+                                </td>
+                                <td>7,469.10</td>
+                                <td>7,469.10</td>
+                                <td>0.00</td>
+                                <td>Exento</td>
+                                <td>0.00</td>
+                                <td>02/02/2025</td>
+                                <td>MXN</td>
+                                <td>1</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+                <div class="mt-2">
+                    <span class="badge badge-success">CORRECTO</span>
+                    <span class="badge badge-danger ml-2">INCORRECTO</span>
+                </div>
+
+                <div class="mt-2 p-2 bg-light border">
+                    Cuando Cód. SAT empieza = 1 - 6 (Es Producto) debe de tener Cve. Unidad distinta de E48 | Cuando Cód.
+                    SAT empieza = 7-9 (Es Servicio) debe tener Cve. Unidad servicio) /Cód. Autorizado Dpto. Fiscal
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+<!--Modal Validador 💀-->
+<!--Modal Prorrateadas-->
+<div class="modal fade" id="modalSucursales">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+           
+            <div class="modal-header header-blue">
+                <h5 class="modal-title text-white">Sucursales</h5>
+                <button type="button" class="close text-white" data-dismiss="modal">
+                    <span>&times;</span>
+                </button>
+            </div>
+
+           
+            <div class="modal-body">
+
+               
+                <div class="tabla-container p-2">
+
+                    <div class="table-responsive">
+                        <table class="table table-hover table-bordered table-sm mb-0">
+                            <thead class="thead-blue">
+                                <tr>
+                                    <th style="width:40px;"></th>
+                                    <th>Sucursal</th>
+                                    <th>Zona</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="tablaSucursales">
+                                <tr class="fila-seleccionada">
+                                    <td><div class="cuadro"></div></td>
+                                    <td>AUROMAR-AGREGADOS</td>
+                                    <td>OTRAS</td>
+                                    <td>SONORA</td>
+                                </tr>
+
+                                <tr>
+                                    <td><div class="cuadro"></div></td>
+                                    <td>AUROMAR-ALAMOS</td>
+                                    <td>OTRAS</td>
+                                    <td>SONORA</td>
+                                </tr>
+
+                                <tr>
+                                    <td><div class="cuadro"></div></td>
+                                    <td>AUROMARBLOCKERA</td>
+                                    <td>OTRAS</td>
+                                    <td>NINGUNO</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                </div>
+
+               
+                <div class="text-center mt-3">
+                    <button class="btn btn-primary btn-lg btn-aceptar">
+                        <i class="fas fa-check"></i> Aceptar
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+<!--Modal Prorrateadas-->

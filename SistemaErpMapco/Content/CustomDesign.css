@@ -1,0 +1,70 @@
+﻿
+.header-blue {
+    background-color: #2e86c1;
+}
+
+
+.fila-seleccionada {
+    background-color: #f0ecb0 !important;
+}
+
+
+#tablaResultados tr:hover,
+#tablaProveedores tr:hover {
+    cursor: pointer;
+}
+
+
+.sidebar-filtros {
+    background-color: #f4f6f9;
+    border-right: 1px solid #ddd;
+}
+
+
+.input-gray {
+    background-color: #e9ecef;
+    border: 1px solid #ced4da;
+}
+
+
+
+.table thead,
+.thead-blue {
+    background-color: #5162F0;
+    color: white;
+}
+
+
+.btn-custom,
+.btn-aceptar {
+    height: 45px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+
+.btn-custom {
+    min-width: 120px;
+}
+
+    .btn-custom:not(:last-child) {
+        margin-right: 10px;
+    }
+
+
+.btn-aceptar {
+    min-width: 150px;
+}
+
+.tabla-container {
+    border: 2px solid #2e86c1;
+}
+
+
+.cuadro {
+    width: 15px;
+    height: 15px;
+    background-color: #c0c0c0;
+    margin: auto;
+}

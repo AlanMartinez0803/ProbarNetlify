@@ -1,0 +1,40 @@
+﻿/*body {
+    overflow: hidden;
+}*/
+/* preloader */
+#preloader {
+    text-align:center;
+    position: fixed;
+    top:0; 
+    left:0;
+    right:0; 
+    bottom:0;
+    /*background: #ECF0F5;*/
+    background: rgba(44, 43, 43, 0.81);
+    z-index: 1000;
+    background-image: url('dist/img/squares.gif');
+    background-repeat:no-repeat;
+    background-position:center;
+}
+.cargandoText{
+    display:inline-block;
+    background:transparent;
+    margin-top:20%;
+    font-size:2em;
+    color:rgb(200, 192, 192);
+}
+#loader {
+    
+   /*display:inline-block;
+    /*width: 200px;*/
+    /*height: 200px;*/
+    /*height:100%;*/
+    /*position: absolute;*/
+    /*left: 50%;*/
+    /*top: 50%;*/
+    /*background: url('dist/img/squares.gif') no-repeat center;*/
+    /*opacity: 0.5;*/
+    /*margin: -50px 0 0 -50px;*/
+}
+
+

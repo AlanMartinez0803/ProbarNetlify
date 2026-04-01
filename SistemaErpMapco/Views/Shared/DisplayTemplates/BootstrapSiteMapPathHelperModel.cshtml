@@ -1,0 +1,49 @@
+﻿@model MvcSiteMapProvider.Web.Html.Models.SiteMapPathHelperModel
+@using System.Web.Mvc.Html
+@using System.Linq
+@using MvcSiteMapProvider.Web.Html.Models
+
+<style>
+    .breadcrumb
+    {
+        background-color: #ECF0F5;
+        font-size: 14px;
+        text-align: right;
+    }
+    #div-map
+    {
+        height: 20px;
+    }
+    a
+    {
+        color: #777777;
+    }
+</style>
+<div class="row" id="div-map">
+    @if (Model.Nodes.Count != 1)
+    {
+
+        <ol class="breadcrumb">
+            @foreach (var node in Model.Nodes)
+            {
+                if (node == Model.Nodes.First())
+                {
+                    continue;
+                }
+
+                if (node != Model.Nodes.Last())
+                {
+                    string url = node.IsClickable ? node.Url : "#";
+                    <li><i class="fa fa-circle-o text-aqua"></i> <a href="@url">@node.Title</a></li>
+                }
+                else
+                {
+
+                    <li class="active"><i class="fa fa-circle-o text-aqua"></i> @node.Title</li>
+                }
+            }
+
+
+        </ol>
+    }
+</div>

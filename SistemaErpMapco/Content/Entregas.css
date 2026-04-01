@@ -1,0 +1,150 @@
+﻿.badge {
+    padding: 5px 5px 5px;
+    font-size: 12.025px;
+    font-weight: bold;
+    white-space: nowrap;
+    -webkit-border-radius: 9px;
+    -moz-border-radius: 9px;
+    border-radius: 9px;
+}
+
+
+
+/* Set the size of the div element that contains the map */
+#map {
+    height: 700px;
+    /* The height is 400 pixels */
+    width: 100%;
+    /* The width is the width of the web page */
+}
+
+    .badge:hover {
+        color: #ffffff;
+        text-decoration: none;
+        cursor: pointer;
+    }
+
+.badge-error {
+    background-color: #D83D3D;
+}
+
+    .badge-error:hover {
+        background-color: #D83D3D;
+    }
+
+.badge-warning {
+    background-color: #E8BD39;
+}
+
+    .badge-warning:hover {
+        background-color: #E8BD39;
+    }
+
+.badge-success {
+    background-color: green;
+}
+
+    .badge-success:hover {
+        background-color: green;
+    }
+
+.badge-info {
+    background-color: #3a87ad;
+}
+
+    .badge-info:hover {
+        background-color: #2d6987;
+    }
+
+.badge-inverse {
+    background-color: #333333;
+}
+
+    .badge-inverse:hover {
+        background-color: #1a1a1a;
+    }
+
+.container {
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+    width: 100% !important;
+}
+/* Timeline */
+.timeline {
+    position: relative;
+    padding: 20px 0;
+    list-style: none;
+}
+
+.timeline:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #ddd;
+    left: 30px;
+    margin-left: -1.5px;
+}
+
+.timeline-list {
+    padding-left: 0;
+    margin: 0;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.timeline-badge {
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 16px;
+    text-align: center;
+    position: absolute;
+    top: 0;
+    left: 10px;
+    background: #428bca;
+    border-radius: 50%;
+    z-index: 100;
+    box-shadow: 0 0 0 3px #fff;
+}
+
+.timeline-panel {
+    margin-left: 70px;
+    background: #fff;
+    border: 1px solid #d4d4d4;
+    border-radius: 4px;
+    padding: 10px 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.timeline-heading .timeline-title {
+    margin-top: 0;
+    color: #333;
+    font-weight: bold;
+}
+
+.timeline-body p {
+    margin-bottom: 0;
+}
+.timeline-badge-custodia { background: #099220; }
+.timeline-badge-generada { background: #5bc0de; }
+.timeline-badge-asignada { background: #f0ad4e; }
+.timeline-badge-pactada { background: #f8f405; }
+.timeline-badge-aceptada { background: #5cb85c; }
+.timeline-badge-rechazada { background: #d9534f; }
+.timeline-badge-entrega { background: #428bca; }
+.timeline-badge-rechazada-cliente { background: #b52b65; }
+.timeline-badge-cancelada { background: #777; }
+.timeline-badge-pendiente { background: #888; }
+.timeline-badge-editada { background: #6f42c1; }
+.timeline-badge-transito { background: #00bcd4; }
+.timeline-badge-pendientes { background: #ff9800; }
+.timeline-badge-entregada { background: #009688; }
+.timeline-badge-eliminada { background: #222; }
+.timeline-badge-default { background: #428bca; }

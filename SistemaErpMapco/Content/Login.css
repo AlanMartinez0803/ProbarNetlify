@@ -1,0 +1,111 @@
+﻿body {
+    background-image: url('dist/img/wall-005.jpg');
+}
+
+.content {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.btn-login {
+    background-color: #2E779A;
+    color: white;
+    width: 100%;
+}
+
+.btn-danger{
+    width: 100%;
+}
+
+.btn-login:active,
+.btn-login:focus,
+.btn-login:hover{
+    color: white;
+    background-color: #25617E;
+}
+
+.failed {
+    /*text-align: center;
+    font-weight: bold;
+    color: white;
+    background-color: #cc2128;
+    border-radius: 20px;*/
+    text-align: center;
+    font-weight: bold;
+    color: #cc2128;
+    
+}
+
+.labels {
+    font-weight: bold;
+}
+
+.dropdown-header {
+    margin-left: 10px;
+    height: 10px;
+}
+
+.overlay {
+    position: absolute;
+    background: -moz-linear-gradient(top,  rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.73) 0%, rgba(0,0,0,0.66) 0%, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.4) 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgba(0,0,0,0.8)), color-stop(0%,rgba(0,0,0,0.73)), color-stop(0%,rgba(0,0,0,0.66)), color-stop(0%,rgba(0,0,0,0.55)), color-stop(100%,rgba(0,0,0,0.4))); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top,  rgba(0,0,0,0.8) 0%,rgba(0,0,0,0.73) 0%,rgba(0,0,0,0.66) 0%,rgba(0,0,0,0.55) 0%,rgba(0,0,0,0.4) 100%); /* Chrome10+,Safari5.1+ */
+	background: -o-linear-gradient(top,  rgba(0,0,0,0.8) 0%,rgba(0,0,0,0.73) 0%,rgba(0,0,0,0.66) 0%,rgba(0,0,0,0.55) 0%,rgba(0,0,0,0.4) 100%); /* Opera 11.10+ */
+	background: -ms-linear-gradient(top,  rgba(0,0,0,0.8) 0%,rgba(0,0,0,0.73) 0%,rgba(0,0,0,0.66) 0%,rgba(0,0,0,0.55) 0%,rgba(0,0,0,0.4) 100%); /* IE10+ */
+	background: linear-gradient(to bottom,  rgba(0,0,0,0.8) 0%,rgba(0,0,0,0.73) 0%,rgba(0,0,0,0.66) 0%,rgba(0,0,0,0.55) 0%,rgba(0,0,0,0.4) 100%); /* W3C */
+    height: 100%;
+    width: 100%;
+    top: 0;
+    background-attachment: fixed;
+}
+
+#login-container {
+    height: auto;
+    width: 500px;
+    padding-top: 60px;
+}
+
+#login-jumbotron {
+    background-color: #fff;
+    border-radius: 12px 12px 12px 12px;
+    -moz-border-radius: 12px 12px 12px 12px;
+    -webkit-border-radius: 12px 12px 12px 12px;
+    border: 0px solid #000000;
+    -webkit-box-shadow: 9px 9px 18px -3px rgba(0,0,0,0.37);
+    -moz-box-shadow: 9px 9px 18px -3px rgba(0,0,0,0.37);
+    box-shadow: 9px 9px 18px -3px rgba(0,0,0,0.37);
+}
+
+#img-container {
+    text-align: center;
+    
+}
+
+.style-hr {
+    border: 0;
+    height: 1px;
+    background-image: -webkit-linear-gradient(left, #f0f0f0, #8c8b8b, #f0f0f0);
+    background-image: -moz-linear-gradient(left, #f0f0f0, #8c8b8b, #f0f0f0);
+    background-image: -ms-linear-gradient(left, #f0f0f0, #8c8b8b, #f0f0f0);
+    background-image: -o-linear-gradient(left, #f0f0f0, #8c8b8b, #f0f0f0);
+}
+
+h2 {
+    text-align: center;
+    color: #2E779A;
+}
+
+/*Responsivo*/
+
+@media only screen and (max-width:480px) {
+    #login-container{
+        width: auto;
+    }
+
+    #login-jumbotron{
+        width: auto;
+    }
+
+}

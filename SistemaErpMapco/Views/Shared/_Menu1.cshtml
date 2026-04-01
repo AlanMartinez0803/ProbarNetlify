@@ -1,0 +1,10 @@
+﻿<aside class="main-sidebar">
+@if (User.Identity.IsAuthenticated){
+<input type="hidden" value="true" id="menuAutenticated">
+
+}else {
+	<input type="hidden" value="false" id="menuAutenticated">
+
+}   
+</aside>
+@Scripts.Render("~/bundles/RenderMenu")
